@@ -1,0 +1,4 @@
+# Đặt các ảnh chụp màn hình vào thư mục này:
+# 1. Ảnh kết nối PostgreSQL thành công (psql hoặc DBeaver/pgAdmin)
+# 2. Ảnh chạy truy vấn trong sql/03-queries.sql
+# 3. Ảnh kết quả gọi thử API bằng curl hoặc Postman
